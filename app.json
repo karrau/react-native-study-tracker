@@ -3,7 +3,7 @@
     "name": "study-tracker",
     "slug": "study-tracker",
     "version": "1.0.0",
-    "orientation": "landscape",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "studytracker",
     "userInterfaceStyle": "automatic",
